@@ -1,0 +1,32 @@
+# depslib dependency file v1.0
+1782038060 source:d:\invourmedica\proiectgit\algoritmi\src\algoritmi\prim.cpp
+	"Algoritmi.h"
+
+1782037976 d:\invourmedica\proiectgit\algoritmi\include\algoritmi.h
+
+1782039202 source:d:\invourmedica\proiectgit\algoritmi\src\exersare\primex.cpp
+	"Exersare.h"
+
+1782038007 d:\invourmedica\proiectgit\algoritmi\include\exersare.h
+
+1782038603 source:d:\invourmedica\proiectgit\algoritmi\src\main.cpp
+	<iostream>
+	<string>
+	"TestingEngine.h"
+
+1782038018 d:\invourmedica\proiectgit\algoritmi\include\testingengine.h
+	<string>
+
+1782038974 source:d:\invourmedica\proiectgit\algoritmi\src\testing\testingengine.cpp
+	"TestingEngine.h"
+	"Algoritmi.h"
+	"Exersare.h"
+	<cmath>
+	<fstream>
+	<functional>
+	<iomanip>
+	<iostream>
+	<stdexcept>
+	<string>
+	<vector>
+
