@@ -1,0 +1,115 @@
+TASK 1
+
+1. INTELEGEREA EXEMPLULUI PRIM
+
+Algoritmul implementat este Prim.
+
+Fisierele folosite sunt:
+
+1. src/main.cpp
+- Este fisierul principal al proiectului.
+- Porneste programul.
+- Alege algoritmul care va fi testat.
+- Alege modul de testare (exersare sau demo).
+- Apeleaza motorul de testare.
+- Afiseaza scorul final sau eventualele erori.
+
+Liniile importante din main.cpp:
+
+std::string algoritmTestat = "prim";
+- Stabileste ca algoritmul testat este Prim.
+
+std::string mod = "exersare";
+- Stabileste ca se foloseste implementarea din folderul exersare.
+
+testing::modDinString(mod);
+- Transforma textul "exersare" sau "demo" in modul de testare folosit de program.
+
+testing::ruleazaTeste(algoritmTestat, modTestare);
+- Ruleaza toate testele pentru algoritmul selectat.
+
+std::cout << "Scor final";
+- Afiseaza scorul obtinut dupa terminarea testelor.
+
+2. src/exersare/primEx.cpp
+- Contine implementarea algoritmului Prim pe care elevul o scrie pentru exersare.
+- Acest fisier poate fi modificat in timpul invatarii.
+
+3. src/algoritmi/prim.cpp
+- Contine implementarea finala si corecta a algoritmului Prim.
+- Este versiunea oficiala a algoritmului.
+
+4. src/testing/TestingEngine.cpp
+- Contine motorul de testare.
+- Ruleaza testele.
+- Compara raspunsurile obtinute cu raspunsurile corecte.
+- Calculeaza scorul.
+
+5. include/Algoritmi.h
+- Contine declaratiile functiilor algoritmilor.
+
+6. include/Exersare.h
+- Contine declaratiile functiilor pentru implementarea de exersare.
+
+7. include/TestingEngine.h
+- Contine declaratiile functiilor folosite de motorul de testare.
+
+8. inputvalidare/primIn.txt
+- Contine datele de intrare folosite la testarea algoritmului Prim.
+
+9. outputvalidare/primOut.txt
+- Contine raspunsurile corecte pentru datele din primIn.txt.
+
+
+2. DOCUMENTATIA STRUCTURII
+
+Folderul src
+- Contine toate fisierele sursa (.cpp) ale proiectului.
+
+Folderul src/algoritmi
+- Contine implementarea finala si corecta a algoritmilor.
+
+Folderul src/exersare
+- Contine implementarea pe care elevul o realizeaza pentru exersare.
+
+Folderul src/testing
+- Contine motorul care verifica daca implementarea este corecta.
+
+Folderul include
+- Contine fisierele header (.h) folosite de proiect.
+
+Folderul inputvalidare
+- Contine fisierele de intrare pentru testare.
+- Fiecare fisier contine mai multe cazuri de test.
+
+Folderul outputvalidare
+- Contine raspunsurile corecte pentru fisierele din inputvalidare.
+- Aceste fisiere sunt folosite pentru compararea rezultatelor obtinute de algoritm.
+
+Fisierul main.cpp
+- Coordoneaza functionarea intregului proiect.
+
+
+3. DOCUMENTATIA UNEI IMPLEMENTARI
+
+1. Se stabileste algoritmul care trebuie implementat.
+
+2. Se creeaza fisierul de exersare in folderul src/exersare.
+
+3. Se creeaza implementarea finala in folderul src/algoritmi.
+
+4. Se adauga declaratiile functiilor in fisierele header corespunzatoare.
+
+5. Se creeaza fisierul de input in folderul inputvalidare.
+
+6. Se creeaza fisierul de output in folderul outputvalidare.
+
+7. In main.cpp se selecteaza algoritmul care trebuie testat.
+
+8. Se ruleaza programul.
+
+9. Motorul de testare executa toate testele si compara rezultatele obtinute cu raspunsurile corecte.
+
+10. Daca implementarea trece toate testele, algoritmul este considerat corect si se pastreaza implementarea finala in folderul src/algoritmi.
+
+11. Modificarile se salveaza, se face commit in Git si apoi push pe GitHub pentru a actualiza proiectul.

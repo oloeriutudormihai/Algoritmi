@@ -32,6 +32,7 @@
 			<Add option="-Wall" />
 			<Add option="-fexceptions" />
 		</Compiler>
+		<Unit filename="Documentatie/Structura.txt" />
 		<Unit filename="include/Algoritmi.h" />
 		<Unit filename="include/Exersare.h" />
 		<Unit filename="include/TestingEngine.h" />
