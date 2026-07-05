@@ -36,7 +36,9 @@
 		<Unit filename="include/Algoritmi.h" />
 		<Unit filename="include/Exersare.h" />
 		<Unit filename="include/TestingEngine.h" />
+		<Unit filename="inputvalidare/nrCifIn.txt" />
 		<Unit filename="inputvalidare/primIn.txt" />
+		<Unit filename="outputvalidare/nrCifOut.txt" />
 		<Unit filename="outputvalidare/primOut.txt" />
 		<Unit filename="src/algoritmi/prim.cpp" />
 		<Unit filename="src/exersare/primEx.cpp" />
