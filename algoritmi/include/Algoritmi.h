@@ -4,6 +4,7 @@
 namespace algoritmi
 {
     bool estePrim(int n);
+    int nrCif(long long n);
 }
 
 #endif

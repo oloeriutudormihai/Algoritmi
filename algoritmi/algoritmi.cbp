@@ -31,6 +31,7 @@
 		<Compiler>
 			<Add option="-Wall" />
 			<Add option="-fexceptions" />
+			<Add directory="D:/invourmedica/ProiectGit/algoritmi/include" />
 		</Compiler>
 		<Unit filename="Documentatie/Structura.txt" />
 		<Unit filename="include/Algoritmi.h" />
@@ -41,6 +42,7 @@
 		<Unit filename="outputvalidare/nrCifOut.txt" />
 		<Unit filename="outputvalidare/primOut.txt" />
 		<Unit filename="src/algoritmi/prim.cpp" />
+		<Unit filename="src/exersare/nrCifEx.cpp" />
 		<Unit filename="src/exersare/primEx.cpp" />
 		<Unit filename="src/main.cpp" />
 		<Unit filename="src/testing/TestingEngine.cpp" />

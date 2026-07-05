@@ -91,6 +91,23 @@ std::string ruleazaPrim(const std::string& input, testing::ModTestare mod)
 
     return rezultat ? "1" : "0";
 }
+std::string ruleazaNrCif(const std::string& input, testing::ModTestare mod)
+{
+    long long n = std::stoll(input);
+
+    int rezultat;
+
+    if (mod == testing::ModTestare::Demo)
+    {
+        rezultat = algoritmi::nrCif(n);
+    }
+    else
+    {
+        rezultat = exersare::nrCif(n);
+    }
+
+    return std::to_string(rezultat);
+}
 
 using FunctieAlgoritm = std::function<std::string(const std::string&, testing::ModTestare)>;
 
@@ -99,6 +116,11 @@ FunctieAlgoritm gasesteAlgoritm(const std::string& algoritmTestat)
     if (algoritmTestat == "prim")
     {
         return ruleazaPrim;
+    }
+
+    if (algoritmTestat == "nrCif")
+    {
+        return ruleazaNrCif;
     }
 
     throw std::runtime_error("Algoritm necunoscut: " + algoritmTestat);

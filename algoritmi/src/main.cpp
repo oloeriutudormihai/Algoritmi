@@ -4,7 +4,7 @@
 
 int main()
 {
-    std::string algoritmTestat = "prim";
+    std::string algoritmTestat = "nrCif";
     std::string mod = "exersare"; // "demo" sau "exersare"
 
     try
