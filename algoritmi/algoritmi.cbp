@@ -41,7 +41,9 @@
 		<Unit filename="inputvalidare/primIn.txt" />
 		<Unit filename="outputvalidare/nrCifOut.txt" />
 		<Unit filename="outputvalidare/primOut.txt" />
+		<Unit filename="src/algoritmi/ciur.cpp" />
 		<Unit filename="src/algoritmi/prim.cpp" />
+		<Unit filename="src/exersare/ciurEx.cpp" />
 		<Unit filename="src/exersare/nrCifEx.cpp" />
 		<Unit filename="src/exersare/primEx.cpp" />
 		<Unit filename="src/main.cpp" />

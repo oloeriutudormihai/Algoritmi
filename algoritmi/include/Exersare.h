@@ -5,6 +5,7 @@ namespace exersare
 {
     bool estePrim(int n);
     int nrCif(long long n);
+    int ciur(int n);
 }
 
 #endif

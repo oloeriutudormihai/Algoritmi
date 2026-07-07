@@ -4,14 +4,15 @@
 
 int main()
 {
-    std::string algoritmTestat = "nrCif";
-    std::string mod = "exersare"; // "demo" sau "exersare"
+    std::string algoritmTestat = "ciur";
+    std::string mod = "exersare";
 
     try
     {
         testing::ModTestare modTestare = testing::modDinString(mod);
 
-        testing::RezultatTestare rezultat = testing::ruleazaTeste(algoritmTestat, modTestare);
+        testing::RezultatTestare rezultat =
+            testing::ruleazaTeste(algoritmTestat, modTestare);
 
         std::cout << "\nScor final: " << rezultat.scor << "/100\n";
     }
