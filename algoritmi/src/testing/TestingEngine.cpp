@@ -125,6 +125,24 @@ std::string ruleazaCiur(const std::string& input, testing::ModTestare mod)
 
     return std::to_string(rezultat);
 }
+std::string ruleazaCifraControl(const std::string& input, testing::ModTestare mod)
+{
+    long long n = std::stoll(input);
+
+    int rezultat;
+
+    if (mod == testing::ModTestare::Demo)
+    {
+        rezultat = algoritmi::cifraControl(n);
+    }
+    else
+    {
+        rezultat = exersare::cifraControl(n);
+    }
+
+    return std::to_string(rezultat);
+}
+
 using FunctieAlgoritm = std::function<std::string(const std::string&, testing::ModTestare)>;
 
 FunctieAlgoritm gasesteAlgoritm(const std::string& algoritmTestat)
@@ -142,6 +160,11 @@ if (algoritmTestat == "nrCif")
 if (algoritmTestat == "ciur")
 {
     return ruleazaCiur;
+}
+
+if (algoritmTestat == "cifraControl")
+{
+    return ruleazaCifraControl;
 }
 
 throw std::runtime_error("Algoritm necunoscut: " + algoritmTestat);

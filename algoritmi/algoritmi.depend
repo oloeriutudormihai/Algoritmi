@@ -2,14 +2,14 @@
 1783282733 source:d:\invourmedica\proiectgit\algoritmi\src\algoritmi\prim.cpp
 	"Algoritmi.h"
 
-1783458324 d:\invourmedica\proiectgit\algoritmi\include\algoritmi.h
+1783613850 d:\invourmedica\proiectgit\algoritmi\include\algoritmi.h
 
 1782039202 source:d:\invourmedica\proiectgit\algoritmi\src\exersare\primex.cpp
 	"Exersare.h"
 
-1783458334 d:\invourmedica\proiectgit\algoritmi\include\exersare.h
+1783613864 d:\invourmedica\proiectgit\algoritmi\include\exersare.h
 
-1783458361 source:d:\invourmedica\proiectgit\algoritmi\src\main.cpp
+1783614125 source:d:\invourmedica\proiectgit\algoritmi\src\main.cpp
 	<iostream>
 	<string>
 	"TestingEngine.h"
@@ -17,7 +17,7 @@
 1782038018 d:\invourmedica\proiectgit\algoritmi\include\testingengine.h
 	<string>
 
-1783458802 source:d:\invourmedica\proiectgit\algoritmi\src\testing\testingengine.cpp
+1783614467 source:d:\invourmedica\proiectgit\algoritmi\src\testing\testingengine.cpp
 	"TestingEngine.h"
 	"Algoritmi.h"
 	"Exersare.h"
@@ -37,5 +37,14 @@
 	"Algoritmi.h"
 
 1783458462 source:d:\invourmedica\proiectgit\algoritmi\src\exersare\ciurex.cpp
+	"Exersare.h"
+
+1783613874 source:d:\invourmedica\proiectgit\algoritmi\src\algoritmi\cifracontrol.cpp
+	"Algoritmi.h"
+
+1783279208 source:d:\invourmedica\proiectgit\algoritmi\src\algoritmi\nrcif.cpp
+	"Algoritmi.h"
+
+1783613906 source:d:\invourmedica\proiectgit\algoritmi\src\exersare\cifracontrolex.cpp
 	"Exersare.h"
 

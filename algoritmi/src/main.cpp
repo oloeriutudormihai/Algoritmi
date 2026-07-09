@@ -4,7 +4,7 @@
 
 int main()
 {
-    std::string algoritmTestat = "ciur";
+    std::string algoritmTestat = "cifraControl";
     std::string mod = "exersare";
 
     try
